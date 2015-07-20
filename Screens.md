@@ -1,0 +1,5 @@
+![Portfolio](http://i280.photobucket.com/albums/kk200/Shain_Sia_Kho/Portfolio_zpsvuc9c5ic.png)
+![index](http://i280.photobucket.com/albums/kk200/Shain_Sia_Kho/Main_zpsknq7oxsx.png)
+![contact](http://i280.photobucket.com/albums/kk200/Shain_Sia_Kho/contact_zpssqbjsogj.png)
+![rates](http://i280.photobucket.com/albums/kk200/Shain_Sia_Kho/rate_zpsmawynbct.png)
+![about](http://i280.photobucket.com/albums/kk200/Shain_Sia_Kho/about_zpsmenqsln3.png)
